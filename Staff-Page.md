@@ -5,6 +5,7 @@ Clicking edit status under a request brings up this modal:
 ![image](https://github.com/user-attachments/assets/d15d39d5-e806-44d2-b93f-fb4e941a7f5d)
 
 Here is where the staff member would mark a request as completed.
+
 ![image](https://github.com/user-attachments/assets/32b7ab7b-d195-46e6-b41e-c9dd4fe0569f)
 
 ![image](https://github.com/user-attachments/assets/c5852afc-0cf8-4246-bad9-d57241521f51)
