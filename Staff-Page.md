@@ -6,5 +6,14 @@ Clicking edit status under a request brings up this modal:
 
 Here is where the staff member would mark a request as completed.
 ![image](https://github.com/user-attachments/assets/32b7ab7b-d195-46e6-b41e-c9dd4fe0569f)
+
 ![image](https://github.com/user-attachments/assets/c5852afc-0cf8-4246-bad9-d57241521f51)
+
 ![image](https://github.com/user-attachments/assets/4274bd60-669b-4e5c-a081-a485d66ec408)
+
+At the top are the various filters, of which multiple or none can be applied.
+**Apartment Filter**
+![image](https://github.com/user-attachments/assets/c77927bb-b37f-4177-9939-e31a5cdfbccf)
+
+**Apartment + Area Filter**
+![image](https://github.com/user-attachments/assets/de1a3fed-c4f5-4a13-8ee0-e5c9b2ee3916)
